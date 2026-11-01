@@ -5,7 +5,7 @@ All voice engines are embedded within the application, so it can be used at any 
 
 This repository is used to distribute the Windows installer.
 
-![Screenshot](screenshot/h_dark.png)
+![Screenshot](screenshot/en-dark.png)
 
 ## Main Features
 - Lightweight – Uses minimal RAM and runs smoothly on laptops or PCs with standard specifications.
