@@ -19,8 +19,8 @@ This repository is used to distribute the Windows installer.
 - Export to WAV file – The rendered output can be saved directly as a WAV file for optimal quality. Suitable for use in videos, podcasts, presentations, or learning materials. for Pro users.
 <!-- - Dark mode support for a more comfortable user experience. -->
 
-## Audio Management
-- Manage list of generated audios of texts.
+## Generated Management Results
+- Manage list of generated audios of results.
 
 ## Download
 Get the latest release from the Releases page:
