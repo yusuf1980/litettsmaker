@@ -5,7 +5,7 @@ All voice engines are embedded within the application, so it can be used at any 
 
 This repository is used to distribute the Windows installer.
 
-![Screenshot](screenshot/en-dark.png)
+![Screenshot](screenshot/sc_2.png)
 
 ## Main Features
 - Lightweight – Uses minimal RAM and runs smoothly on laptops or PCs with standard specifications.
@@ -17,7 +17,10 @@ This repository is used to distribute the Windows installer.
 - AI model for intonation – The application automatically adds pauses, word emphasis, and pitch variation to make the output sound closer to human speech. It no longer sounds flat or choppy.
 - Speed control – The speaking tempo can be slowed down or sped up..
 - Export to WAV file – The rendered output can be saved directly as a WAV file for optimal quality. Suitable for use in videos, podcasts, presentations, or learning materials. for Pro users.
-- Dark mode support for a more comfortable user experience.
+<!-- - Dark mode support for a more comfortable user experience. -->
+
+## Audio Management
+- Manage list of generated audios of texts.
 
 ## Download
 Get the latest release from the Releases page:
